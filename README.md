@@ -2,8 +2,8 @@
 
 ## Summary
 
-A command-line application for managing store stock. Users can add, view,
-search, update, and delete products, and identify items running low.
+A command-line and graphical application for managing store stock. Users can
+add, view, search, update, and delete products, and identify items running low.
 
 ## Features
 
@@ -16,9 +16,9 @@ search, update, and delete products, and identify items running low.
 ## Technology
 
 - Python 3.10+
-- SQLite (Python standard library; no extra packages required)
+- SQLite and Tkinter (Python standard library; no extra packages required)
 
-## Run
+## Run the console version
 
 ```powershell
 python inventory.py
@@ -31,11 +31,30 @@ To use a different database file:
 python inventory.py --db path\to\inventory.db
 ```
 
+## Run the graphical version
+
+```powershell
+python gui.py
+```
+
+The GUI uses the same `inventory.db` database by default. To choose another
+database, run:
+
+```powershell
+python gui.py --db path\to\inventory.db
+```
+
+Select a row in the table to load it into the form before updating or deleting.
+The low-stock report defaults to a threshold of 5 units; edit the threshold
+field to change it.
+
 ## Tests
 
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+Tkinter must be installed with Python to run the graphical version.
 
 ## Group Details
 
@@ -44,6 +63,7 @@ python -m unittest discover -s tests -v
 | Syed hamza junaid | F23BRIN1E02085 | Group Leader |
 | Ahmed hassan | F23BRIN1E02057  | Member |
 | Umair ashfaq | F23BRIN1E02080  | Member |
+
 
 **Course:** ROBOTICS  
 **Instructor:** Muzammil Ur Rehman  
