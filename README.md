@@ -61,7 +61,7 @@ Tkinter must be installed with Python to run the graphical version.
 | Name | Roll Number | Role |
 |------|-------------|------|
 | Syed hamza junaid | F23BRIN1E02085 | Group Leader |
-| Ahmed hassan | F23BRIN1E02057  | Member |
+| Ahmad hassan | F23BRIN1E02057  | Member |
 | Umair ashfaq | F23BRIN1E02080  | Member |
 
 
